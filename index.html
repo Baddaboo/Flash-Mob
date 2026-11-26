@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Flash Mob</title>
+  <meta name="description" content="Interactive fullscreen WebGL2 3D simulation" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Flash Mob" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Flash Mob" />
+  <meta property="og:description" content="Interactive fullscreen WebGL2 3D simulation" />
+  <meta property="og:image" content="cover.jpeg" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Flash Mob" />
+  <meta name="twitter:description" content="Interactive fullscreen WebGL2 3D simulation" />
+  <meta name="twitter:image" content="cover.jpeg" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="favicon.svg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <canvas id="gl-canvas"></canvas>
+
+  <button id="menu-toggle" class="dot-toggle" aria-label="Toggle settings menu" aria-expanded="false" title="Settings">
+    <span class="dot"></span>
+  </button>
+
+  <aside id="settings-panel" class="settings-panel hidden" aria-hidden="true">
+    <div class="panel-header">
+      <h2>Settings</h2>
+      <div class="header-actions">
+        <button id="btn-reset-pose" class="btn-small" title="Reset disk to 0°">0°</button>
+        <button id="btn-trigger-now" class="btn-small" title="Rotate now">Rotate</button>
+      </div>
+    </div>
+
+    <div class="panel-body">
+      <section class="param-group">
+        <h3>Configurations</h3>
+        <div id="configs-list" class="config-list"></div>
+        <div class="config-actions">
+          <button id="btn-save-config" class="btn-small" title="Save to browser storage">Save</button>
+          <button id="btn-load-config" class="btn-small" title="Load from JSON file">Load</button>
+          <button id="btn-export-config" class="btn-small" title="Download JSON file">Export</button>
+          <button id="btn-delete-config" class="btn-small" title="Delete selected configuration">Delete</button>
+          <button id="btn-reset-configs" class="btn-small" title="Reset configurations list to defaults">Reset</button>
+        </div>
+        <input type="file" id="file-load-config" accept=".json,application/json" style="display:none" />
+      </section>
+
+      <div id="dynamic-params"></div>
+    </div>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,13 @@
+{
+  "default": "default.json",
+  "presets": [
+    {
+      "name": "Default",
+      "file": "default.json"
+    },
+    {
+      "name": "RGB",
+      "file": "RGB.json"
+    }
+  ]
+}
